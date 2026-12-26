@@ -48,7 +48,7 @@ recipes/{language}/{product}/{version}/{recipe}/
 ## Recipes
 
 <!-- recipes-table-start -->
-*Last updated 2026-04-21 19:00 UTC*
+*Last updated 2026-12-26 12:40 UTC*
 
 | | Python | JavaScript | Go | .NET | Java | Rust | CLI |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ recipes/{language}/{product}/{version}/{recipe}/
 | Voice Agents \`v1\` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Text Analysis \`v1\` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Total** | **47/47** | **47/47** | **47/47** | **47/47** | **47/47** | **47/47** | **46/47** |
-| **Tests** | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| **Tests** | — | — | — | — | — | — | — |
 <!-- recipes-table-end -->
 
 ## Agent schedules
